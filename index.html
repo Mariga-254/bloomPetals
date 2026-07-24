@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloom & Petal — Premium Flower Boutique</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">🌸</span>
+        <span>Bloom <em>&amp;</em> Petal</span>
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#featured" class="nav__link">Shop</a></li>
+        <li><a href="#occasions" class="nav__link">Occasions</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="nav__cart-btn" id="cartBtn" aria-label="Shopping cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="nav__cart-count" id="cartCount">0</span>
+        </button>
+        <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-shapes">
+      <div class="hero__shape hero__shape--1"></div>
+      <div class="hero__shape hero__shape--2"></div>
+      <div class="hero__shape hero__shape--3"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Fresh · Handcrafted · Delivered</p>
+        <h1 class="hero__title">Flowers That <em>Say It All</em></h1>
+        <p class="hero__subtitle">Curated bouquets and arrangements for every moment — from intimate gestures to grand celebrations.</p>
+        <div class="hero__ctas">
+          <a href="#featured" class="btn btn--primary">Shop Now</a>
+          <a href="#occasions" class="btn btn--ghost">Browse Occasions</a>
+        </div>
+        <div class="hero__badges">
+          <div class="hero__badge"><span>🚚</span> Same-day delivery</div>
+          <div class="hero__badge"><span>🌿</span> 100% fresh blooms</div>
+          <div class="hero__badge"><span>⭐</span> 4.9 / 5 rating</div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__flower-card">
+          <div class="hero__flower-emoji">💐</div>
+          <div class="hero__flower-ring hero__flower-ring--1"></div>
+          <div class="hero__flower-ring hero__flower-ring--2"></div>
+          <div class="hero__flower-ring hero__flower-ring--3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container trust-bar__inner">
+      <div class="trust-item"><span class="trust-item__icon">🌸</span><span>10,000+ Happy Customers</span></div>
+      <div class="trust-item"><span class="trust-item__icon">🚚</span><span>Free delivery over $60</span></div>
+      <div class="trust-item"><span class="trust-item__icon">🔄</span><span>Easy replacements</span></div>
+      <div class="trust-item"><span class="trust-item__icon">🎁</span><span>Gift wrapping included</span></div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured section" id="featured">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Our Collection</p>
+        <h2 class="section__title">Bestselling Bouquets</h2>
+        <p class="section__subtitle">Each arrangement is crafted by our expert florists using the freshest seasonal blooms.</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="roses">Roses</button>
+        <button class="filter-btn" data-filter="mixed">Mixed</button>
+        <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- OCCASIONS -->
+  <section class="occasions section" id="occasions">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Shop by Occasion</p>
+        <h2 class="section__title">Every Moment Deserves Flowers</h2>
+      </div>
+      <div class="occasions__grid">
+        <div class="occasion-card occasion-card--pink fade-in">
+          <div class="occasion-card__emoji">💕</div>
+          <h3>Romance</h3>
+          <p>Anniversaries, dates &amp; love</p>
+          <a href="#featured" class="occasion-card__link">Shop →</a>
+        </div>
+        <div class="occasion-card occasion-card--yellow">
+          <div class="occasion-card__emoji">🎂</div>
+          <h3>Birthdays</h3>
+          <p>Make their day unforgettable</p>
+          <a href="#featured" class="occasion-card__link">Shop →</a>
+        </div>
+        <div class="occasion-card occasion-card--white">
+          <div class="occasion-card__emoji">💍</div>
+          <h3>Weddings</h3>
+          <p>Bouquets &amp; venue arrangements</p>
+          <a href="#featured" class="occasion-card__link">Shop →</a>
+        </div>
+        <div class="occasion-card occasion-card--green">
+          <div class="occasion-card__emoji">🎉</div>
+          <h3>Celebrations</h3>
+          <p>Graduations, promotions &amp; more</p>
+          <a href="#featured" class="occasion-card__link">Shop →</a>
+        </div>
+        <div class="occasion-card occasion-card--purple">
+          <div class="occasion-card__emoji">🕊️</div>
+          <h3>Sympathy</h3>
+          <p>Thoughtful condolences</p>
+          <a href="#featured" class="occasion-card__link">Shop →</a>
+        </div>
+        <div class="occasion-card occasion-card--orange">
+          <div class="occasion-card__emoji">🏠</div>
+          <h3>Home Décor</h3>
+          <p>Brighten any living space</p>
+          <a href="#featured" class="occasion-card__link">Shop →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="container promo-banner__inner">
+      <div class="promo-banner__text">
+        <h2>Get 15% Off Your First Order</h2>
+        <p>Use code <strong>BLOOM15</strong> at checkout. Valid for new customers only.</p>
+      </div>
+      <a href="#featured" class="btn btn--white">Claim Offer</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Customer Love</p>
+        <h2 class="section__title">What People Are Saying</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Absolutely stunning arrangement! The roses were fresh for over two weeks. My partner was speechless."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">S</div>
+            <div><strong>Sarah M.</strong><span>New York, NY</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in" style="transition-delay:0.1s">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Ordered the luxury bouquet for my mom's birthday. It arrived on time, beautifully packaged. Will order again!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">J</div>
+            <div><strong>James R.</strong><span>Los Angeles, CA</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in" style="transition-delay:0.2s">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"The wedding flowers were beyond our expectations. Every guest was complimenting the centerpieces all night."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">E</div>
+            <div><strong>Emily &amp; Tom K.</strong><span>Chicago, IL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__visual">
+        <div class="about__image-frame">
+          <div class="about__image-emoji">🌺</div>
+        </div>
+        <div class="about__stat-card about__stat-card--1">
+          <strong>12+</strong><span>Years of craft</span>
+        </div>
+        <div class="about__stat-card about__stat-card--2">
+          <strong>50k+</strong><span>Orders delivered</span>
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="section__eyebrow">Our Story</p>
+        <h2 class="section__title">Born From a Passion for Beauty</h2>
+        <p>Bloom &amp; Petal was founded in 2012 by two sisters who believed every flower tells a story. What started as a small stall at the local farmers' market has grown into a beloved boutique serving thousands of customers across the country.</p>
+        <p>We work directly with local growers and international farms to bring you the freshest, most vibrant blooms — always cut within 24 hours of delivery.</p>
+        <div class="about__features">
+          <div class="about__feature"><span>✔</span> Sustainably sourced</div>
+          <div class="about__feature"><span>✔</span> Expert florist team</div>
+          <div class="about__feature"><span>✔</span> Carbon-neutral packaging</div>
+          <div class="about__feature"><span>✔</span> 100% satisfaction guarantee</div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <p class="section__eyebrow">Get in Touch</p>
+        <h2 class="section__title">We'd Love to Hear From You</h2>
+        <p>Whether you need help choosing an arrangement or want to plan something special, our team is here for you.</p>
+        <div class="contact__details">
+          <div class="contact__detail"><span>📍</span><div><strong>Visit Us</strong><p><span>Nairobi Branch:Kilimani</span><br>
+          <span>Mombasa Branch:Likoni</span></p></div></div>
+          <div class="contact__detail"><span>📞</span><div><strong>Call Us</strong><p>+254 785 563320</p></div></div>
+          <div class="contact__detail"><span>✉️</span><div><strong>Email Us</strong><p>giftsluli@gmail.com</p></div></div>
+          <div class="contact__detail"><span>🕐</span><div><strong>Hours</strong><p>Mon–Sat: 6am–6pm · Sun: 16am–6pm</p></div></div>
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Jane Smith" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="enter ur email" required />
+        </div>
+        <div class="form-group">
+          <label for="occasion">Occasion</label>
+          <select id="occasion">
+            <option value="">Select an occasion</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Wedding</option>
+            <option>Sympathy</option>
+            <option>Just Because</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us how we can help..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        <p class="form-success" id="formSuccess">Thank you! We'll be in touch shortly. 🌸</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo"><span>🌸</span><span>Bloom <em>&amp;</em> Petal</span></a>
+        <p>Bringing beauty and joy to every doorstep since 2012.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram" class="footer__social">📷</a>
+          <a href="#" aria-label="Facebook" class="footer__social">👍</a>
+          <a href="#" aria-label="Pinterest" class="footer__social">📌</a>
+          <a href="#" aria-label="Twitter" class="footer__social">🐦</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#featured">All Bouquets</a></li>
+          <li><a href="#featured">Roses</a></li>
+          <li><a href="#featured">Seasonal</a></li>
+          <li><a href="#featured">Luxury</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Delivery Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 Bloom &amp; Petal. All rights reserved.</p>
+      <p>Made with 💚 for flower lovers everywhere.</p>
+    </div>
+  </footer>
+
+  <!-- CART MODAL -->
+  <div class="cart-modal" id="cartModal" role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="cart-modal__backdrop" id="cartBackdrop"></div>
+    <div class="cart-modal__panel">
+      <div class="cart-modal__header">
+        <h3>Your Cart 🛒</h3>
+        <button class="cart-modal__close" id="cartClose" aria-label="Close cart">✕</button>
+      </div>
+      <div class="cart-modal__items" id="cartItems"></div>
+      <div class="cart-modal__footer" id="cartFooter"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
